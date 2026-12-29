@@ -14,7 +14,7 @@ Otwórz stronę [przejdzie.pl](https://przejdzie.pl) albo pobierz plik `index.ht
 
 ## Zasady
 
-Całość jest bezpłatna i nie ma płatnej wersji. Korzystanie do niczego nie zobowiązuje i nie jest zgodą na otrzymywanie ofert. Narzędzie udostępnia bezpłatnie na licencji open source jego autor, firma PioZon BC. Nie jest ono częścią jej płatnej oferty.
+Całość jest bezpłatna i nie ma płatnej wersji. Korzystanie do niczego nie zobowiązuje i nie jest zgodą na otrzymywanie ofert. Autor i prawa autorskie: zobacz [plik licencji](LICENSE).
 
 To niezależne narzędzie, a nie oficjalna aplikacja e-Doręczeń.
 
